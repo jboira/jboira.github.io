@@ -1,0 +1,42 @@
+{
+  "portal": {
+    "titulo": "Aula interactiva de Javier Boira",
+    "subtitulo": "Simuladores y recursos web interactivos de Tecnología e Ingeniería e Informática."
+  },
+  "areas": [
+    {
+      "id": "tecnologia-ingenieria",
+      "nombre": "Tecnología e Ingeniería",
+      "subtemas": [
+        {
+          "id": "termodinamica",
+          "nombre": "Termodinámica"
+        }
+      ]
+    },
+    {
+      "id": "informatica",
+      "nombre": "Informática",
+      "subtemas": []
+    }
+  ],
+  "actividades": [
+    {
+      "id": "simulador-otto-diesel",
+      "titulo": "Motor de 4 tiempos: Ciclo Otto y Ciclo Diésel",
+      "descripcion": "Explora paso a paso los cuatro tiempos del motor de gasolina (ciclo Otto) y del motor Diésel, sincronizados en tiempo real con su diagrama termodinámico P-V, comparativa superpuesta y cuestionarios de autoevaluación.",
+      "area": "tecnologia-ingenieria",
+      "subtema": "termodinamica",
+      "palabrasClave": [
+        "ciclo Otto",
+        "ciclo Diésel",
+        "motor 4 tiempos",
+        "diagrama P-V",
+        "combustión",
+        "autoevaluación"
+      ],
+      "url": "https://jboira.github.io/simulador-otto-diesel/",
+      "icono": "motor-otto-diesel"
+    }
+  ]
+}
