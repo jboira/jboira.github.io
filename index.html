@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aula interactiva de Javier Boira</title>
-  <meta name="description" content="Situaciones de aprendizaje y simuladores web interactivos de Tecnología, Termodinámica e Ingeniería.">
+  <meta name="description" content="Situaciones de aprendizaje y simuladores web interactivos de Tecnología e Ingeniería e Informática.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,28 +12,52 @@
     <div class="container hero-inner">
       <div class="hero-copy">
         <span class="hero-badge">Situaciones de aprendizaje</span>
-        <h1>Aula interactiva de Javier Boira</h1>
-        <p class="hero-subtitle">
-          Simuladores y recursos web interactivos para explorar paso a paso conceptos de Tecnología, Termodinámica e Ingeniería directamente desde el navegador.
+        <h1 id="portal-title">Aula interactiva de Javier Boira</h1>
+        <p id="portal-subtitle" class="hero-subtitle">
+          Simuladores y recursos web interactivos de Tecnología e Ingeniería e Informática.
         </p>
-      </div>
-      <div class="hero-stats" aria-live="polite">
-        <div class="stat-pill">
-          <strong id="stat-total">0</strong>
-          <span id="stat-label">actividades publicadas</span>
-        </div>
       </div>
     </div>
   </header>
 
   <main class="container main-content">
-    <!-- Dynamic category filter bar -->
-    <section class="filter-section" aria-label="Filtrar actividades por materia o categoría">
-      <div class="filter-header">
-        <h2>Actividades disponibles</h2>
-        <span id="filter-count" class="filter-count">Mostrando todas</span>
+    <!-- 2-Level Filter Panel + Keyword Filter -->
+    <section class="filter-panel" aria-label="Filtros de actividades por área, subtema y palabras clave">
+      <div class="filter-top-row">
+        <div>
+          <h2>Explorar actividades</h2>
+          <span id="filter-count" class="filter-count">Cargando catálogo...</span>
+        </div>
+        <div class="keyword-search-wrap">
+          <label for="keyword-input" class="sr-only">Filtrar por palabra clave</label>
+          <input
+            id="keyword-input"
+            type="search"
+            placeholder="Filtrar por palabra clave (ej. Otto, P-V)..."
+            autocomplete="off"
+          >
+        </div>
       </div>
-      <div id="category-filters" class="filter-pills" role="tablist" aria-label="Categorías"></div>
+
+      <!-- Level 1: Areas -->
+      <div class="filter-level">
+        <span class="level-label">1. Área</span>
+        <div id="area-filters" class="filter-pills" role="tablist" aria-label="Áreas principales"></div>
+      </div>
+
+      <!-- Level 2: Subtopics -->
+      <div id="subtema-level" class="filter-level">
+        <span class="level-label">2. Bloque / Tema</span>
+        <div id="subtema-filters" class="filter-pills" role="tablist" aria-label="Bloques temáticos"></div>
+      </div>
+
+      <!-- Active keyword chip (shown when user clicks a keyword or types) -->
+      <div id="active-keyword-bar" class="active-keyword-bar" hidden>
+        <span>Palabra clave activa:</span>
+        <button id="btn-clear-keyword" type="button" class="active-kw-chip" title="Quitar filtro de palabra clave">
+          <span id="active-keyword-text"></span> ✕
+        </button>
+      </div>
     </section>
 
     <!-- Dynamic activity cards grid -->
@@ -43,11 +67,10 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>Aula interactiva de Javier Boira</span>
-      <span>Recursos educativos interactivos · GitHub Pages</span>
+      <span aria-live="polite"><strong id="stat-total">0</strong> <span id="stat-label">actividades publicadas</span> · GitHub Pages</span>
     </div>
   </footer>
 
-  <script src="catalogo.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
