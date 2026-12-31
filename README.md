@@ -1,6 +1,6 @@
 # Aula interactiva de Javier Boira
 
-Portal público con situaciones de aprendizaje y simuladores web interactivos de Tecnología, Termodinámica e Ingeniería.
+Portal público con situaciones de aprendizaje y simuladores web interactivos de Tecnología e Ingeniería e Informática.
 
 ## Web publicada
 
@@ -8,4 +8,4 @@ https://jboira.github.io/
 
 ## Mantenimiento del catálogo
 
-Todas las actividades del índice se definen en `catalogo.js`. Al añadir una nueva entrada y actualizar la rama `main`, GitHub Pages republica la web automáticamente.
+La taxonomía en dos niveles (área y bloque temático) y las actividades con sus palabras clave se configuran en `catalogo.json`. Al actualizar la rama `main`, GitHub Pages republica la web automáticamente.
