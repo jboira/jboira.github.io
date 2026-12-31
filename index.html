@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula interactiva de Javier Boira</title>
+  <meta name="description" content="Situaciones de aprendizaje y simuladores web interactivos de Tecnología, Termodinámica e Ingeniería.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge">Situaciones de aprendizaje</span>
+        <h1>Aula interactiva de Javier Boira</h1>
+        <p class="hero-subtitle">
+          Simuladores y recursos web interactivos para explorar paso a paso conceptos de Tecnología, Termodinámica e Ingeniería directamente desde el navegador.
+        </p>
+      </div>
+      <div class="hero-stats" aria-live="polite">
+        <div class="stat-pill">
+          <strong id="stat-total">0</strong>
+          <span id="stat-label">actividades publicadas</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Dynamic category filter bar -->
+    <section class="filter-section" aria-label="Filtrar actividades por materia o categoría">
+      <div class="filter-header">
+        <h2>Actividades disponibles</h2>
+        <span id="filter-count" class="filter-count">Mostrando todas</span>
+      </div>
+      <div id="category-filters" class="filter-pills" role="tablist" aria-label="Categorías"></div>
+    </section>
+
+    <!-- Dynamic activity cards grid -->
+    <section id="cards-grid" class="cards-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Aula interactiva de Javier Boira</span>
+      <span>Recursos educativos interactivos · GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="catalogo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
