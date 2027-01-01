@@ -57,6 +57,36 @@
         </g>
       </svg>
     `,
+    'simulador-redes': `
+      <svg viewBox="0 0 320 135" role="img" aria-hidden="true">
+        <!-- Links -->
+        <line x1="160" y1="22" x2="160" y2="52" stroke="#64748b" stroke-width="2"/>
+        <line x1="140" y1="62" x2="72" y2="96" stroke="#16a34a" stroke-width="2.4"/>
+        <line x1="180" y1="62" x2="248" y2="96" stroke="#0284c7" stroke-width="2.4"/>
+        <line x1="160" y1="68" x2="160" y2="96" stroke="#0284c7" stroke-width="2" stroke-dasharray="3 3"/>
+        <!-- Isolation barrier between Red B and Red A -->
+        <line x1="118" y1="88" x2="118" y2="122" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="4 3"/>
+        <circle cx="118" cy="105" r="9" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+        <text x="118" y="108.5" text-anchor="middle" font-size="10" font-weight="800" fill="#dc2626">✕</text>
+        <!-- Internet cloud -->
+        <rect x="128" y="6" width="64" height="20" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+        <text x="160" y="19.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0369a1">Internet · NAT</text>
+        <!-- Central Router -->
+        <rect x="116" y="42" width="88" height="28" rx="7" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+        <text x="160" y="59.5" text-anchor="middle" font-size="10" font-weight="800" fill="#0f172a">Router (2 LAN)</text>
+        <!-- Red B cluster (left, green) -->
+        <rect x="28" y="92" width="76" height="32" rx="7" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+        <text x="66" y="106" text-anchor="middle" font-size="9.5" font-weight="800" fill="#15803d">Red B</text>
+        <text x="66" y="118" text-anchor="middle" font-size="8.5" font-weight="600" fill="#166534">IP fija · Switch 1</text>
+        <!-- Red A cluster (center+right, blue) -->
+        <rect x="136" y="92" width="52" height="32" rx="7" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+        <text x="162" y="106" text-anchor="middle" font-size="9" font-weight="800" fill="#0369a1">Wi-Fi</text>
+        <text x="162" y="118" text-anchor="middle" font-size="8" font-weight="600" fill="#0369a1">DHCP</text>
+        <rect x="200" y="92" width="90" height="32" rx="7" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+        <text x="245" y="106" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0369a1">Red A</text>
+        <text x="245" y="118" text-anchor="middle" font-size="8.5" font-weight="600" fill="#0369a1">DHCP · Switch 2</text>
+      </svg>
+    `,
     generico: `
       <svg viewBox="0 0 320 135" role="img" aria-hidden="true">
         <rect x="60" y="24" width="200" height="88" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
