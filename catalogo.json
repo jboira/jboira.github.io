@@ -17,7 +17,12 @@
     {
       "id": "informatica",
       "nombre": "Informática",
-      "subtemas": []
+      "subtemas": [
+        {
+          "id": "redes",
+          "nombre": "Redes"
+        }
+      ]
     }
   ],
   "actividades": [
@@ -37,6 +42,25 @@
       ],
       "url": "https://jboira.github.io/simulador-otto-diesel/",
       "icono": "motor-otto-diesel"
+    },
+    {
+      "id": "simulador-redes",
+      "titulo": "Simulador de red local: dos redes privadas con NAT y aislamiento",
+      "descripcion": "Configura dos redes IPv4 privadas en un router con doble interfaz LAN, servidor DHCP, direcciones IP fijas, salida a Internet mediante NAT, reglas de aislamiento y pruebas interactivas de ping.",
+      "area": "informatica",
+      "subtema": "redes",
+      "palabrasClave": [
+        "redes locales",
+        "IPv4",
+        "DHCP",
+        "IP fija",
+        "gateway",
+        "NAT",
+        "aislamiento",
+        "ping"
+      ],
+      "url": "https://jboira.github.io/simulador-redes/",
+      "icono": "simulador-redes"
     }
   ]
 }
